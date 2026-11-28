@@ -1,0 +1,14 @@
+HC-4.2 | Page 4 | Waiting periods
+A waiting period of 30 days applies to all claims, except accidental hospitalization.
+
+HC-5.1 | Page 5 | Pre-existing diseases
+Pre-existing diseases are covered after a continuous waiting period of 36 months.
+
+HC-7.3 | Page 7 | Room rent limits
+Room rent is limited to 2 percent of the sum insured per day.
+
+HC-8.1 | Page 8 | Hospitalization coverage
+In-patient hospitalization expenses are covered for a minimum admission period of 24 hours.
+
+HC-9.4 | Page 9 | Network hospital conditions
+Cashless treatment is available only at network hospitals; non-network admissions require reimbursement.
